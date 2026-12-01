@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { FileText, ScanLine, MessageCircle, CalendarDays } from "lucide-react";
+import { FileText, ScanLine, MessageCircle, CalendarDays, Download, Pill, AlertTriangle, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import DashboardShell from "@/components/DashboardShell";
 import { api } from "@/lib/api";
@@ -11,15 +11,25 @@ export default function PatientDashboard() {
   useEffect(() => { api<Array<{ id: number; title: string; status: string }>>("/api/v1/reports").then(setReports).catch(() => setReports([])); }, []);
   return (
     <DashboardShell role="patient" title="Patient Overview">
-      <div className="mb-6 rounded-2xl bg-navy p-6 text-white"><p className="text-blue-200">Your health workspace</p><h2 className="mt-1 text-2xl font-bold">Welcome to MedNexa</h2></div>
-      <div className="grid gap-4 md:grid-cols-3">
-        <Link href="/patient/reports" className="card p-5"><FileText className="text-medical" /><p className="mt-3 text-sm text-slate-500">Approved reports</p><p className="text-3xl font-bold">{reports.length}</p></Link>
-        <Link href="/patient/radiology" className="card p-5"><ScanLine className="text-cyan-700" /><p className="mt-3 text-sm text-slate-500">Imaging studies</p><p className="text-3xl font-bold">—</p></Link>
-        <Link href="/patient/chat" className="card p-5"><MessageCircle className="text-medical" /><p className="mt-3 text-sm text-slate-500">Patient assistant</p><p className="mt-2 font-bold">Start a chat</p></Link>
-      </div>
-      <div className="mt-6 grid gap-6 md:grid-cols-2">
-        <section className="card p-5"><h2 className="font-bold">Recent reports</h2>{reports.length ? reports.slice(0, 4).map(r => <div key={r.id} className="mt-3 rounded-lg bg-slate-50 p-3"><p className="font-semibold">{r.title}</p><p className="text-xs text-emerald-600">{r.status}</p></div>) : <p className="mt-5 text-sm text-slate-500">No approved reports available.</p>}</section>
-        <section className="card p-5"><h2 className="font-bold">Assigned care</h2><div className="mt-4 flex items-center gap-3"><div className="grid h-11 w-11 place-items-center rounded-full bg-blue-100 font-bold text-medical">MH</div><div><p className="font-semibold">Dr. Maya Hassan</p><p className="text-sm text-slate-500">Radiology · Demonstration</p></div></div><div className="mt-5 flex items-center gap-2 text-sm text-slate-500"><CalendarDays size={16} />Next appointment: not scheduled</div></section>
+      <section className="card mb-6 p-5">
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center"><div className="flex items-center gap-4"><div className="grid h-14 w-14 place-items-center rounded-xl bg-navy text-white"><span className="text-lg font-bold">ER</span></div><div><h2 className="text-xl font-bold text-navy">Elena Rostova</h2><p className="mt-1 text-xs text-slate-500">ID: HPX-8834 · Blood: A+ · Patient since 2024</p></div></div><div className="flex gap-2"><Link href="/patient/chat" className="btn-secondary h-10 px-3 text-sm"><MessageCircle size={16}/>Consult Care Team</Link><button className="h-10 rounded-lg border border-slate-200 px-3 text-sm font-semibold text-navy">Export Chart</button></div></div>
+      </section>
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,1.7fr)_minmax(300px,.85fr)]">
+        <div className="space-y-6">
+          <section className="card p-5"><div className="flex items-center gap-2 border-b border-slate-100 pb-4"><ShieldCheck size={19} className="text-emerald-600"/><div><h2 className="font-bold text-navy">Approved Medical Records</h2><p className="text-xs text-slate-500">Doctor-approved and verified patient records</p></div></div>
+            <div className="mt-5">
+              <div className="flex items-start justify-between"><div><span className="rounded-full bg-teal-50 px-2 py-1 text-[10px] font-bold text-teal-700">VERIFIED</span><h3 className="mt-3 font-bold text-navy">Brain MRI Diagnostic Study</h3><p className="mt-1 text-xs text-slate-500">Demo study · October 24, 2024 · Assigned to Dr. Maya Hassan</p></div><button className="grid h-9 w-9 place-items-center rounded-lg border border-slate-200"><Download size={16}/></button></div>
+              <div className="mt-5 rounded-lg bg-slate-50 p-4 text-sm leading-6 text-slate-700"><b className="text-[10px] text-sky-700">RADIOLOGICAL IMPRESSIONS — DEMONSTRATION</b><p className="mt-2">No acute intracranial abnormality is demonstrated in this simulated record. This output must not be used for diagnosis.</p></div>
+              <div className="mt-4 grid grid-cols-2 gap-3"><div className="h-32 rounded-lg bg-slate-800 p-3 text-xs text-slate-300"><b>AXIAL T2-FLAIR</b><p className="mt-16 text-center">Demonstration image</p></div><div className="h-32 rounded-lg bg-slate-800 p-3 text-xs text-slate-300"><b>SAGITTAL T1</b><p className="mt-16 text-center">Demonstration image</p></div></div>
+            </div>
+          </section>
+          <section className="card p-5"><div className="flex items-center gap-2"><FileText size={18} className="text-navy"/><h2 className="font-bold">Approved Reports</h2></div>{reports.length ? reports.map(r=><div key={r.id} className="mt-4 flex items-center justify-between border-t border-slate-100 pt-4"><div><p className="font-semibold text-navy">{r.title}</p><p className="text-xs text-emerald-600">{r.status}</p></div><button className="rounded-lg border border-slate-200 px-3 py-2 text-xs">Download</button></div>) : <p className="mt-4 text-sm text-slate-500">No approved reports available.</p>}</section>
+        </div>
+        <aside className="space-y-6">
+          <section className="card p-5"><div className="flex items-center gap-2"><CalendarDays size={18}/><h2 className="font-bold">Upcoming Consultation</h2></div><div className="mt-4 rounded-lg bg-sky-50 p-4"><p className="text-lg font-bold text-navy">Nov 15</p><p className="mt-1 text-xs text-slate-600">10:30 AM · Radiology Clinic</p><button className="btn-secondary mt-4 h-9 w-full text-xs">Check In Online</button></div></section>
+          <section className="card p-5"><div className="flex items-center gap-2"><Pill size={18}/><h2 className="font-bold">Active Medications</h2></div><div className="mt-4 space-y-3 text-sm"><div className="rounded-lg bg-slate-50 p-3"><b>Lisinopril 10 mg</b><p className="mt-1 text-xs text-slate-500">Once daily · Demonstration</p></div><div className="rounded-lg bg-slate-50 p-3"><b>Vitamin D3 2000 IU</b><p className="mt-1 text-xs text-slate-500">Routine supplement</p></div></div></section>
+          <section className="card p-5"><div className="flex items-center gap-2 text-red-700"><AlertTriangle size={18}/><h2 className="font-bold">Clinical Notices</h2></div><p className="mt-3 rounded-lg bg-red-50 p-3 text-xs text-red-700">Record shown is synthetic and is not medical advice.</p></section>
+        </aside>
       </div>
     </DashboardShell>
   );

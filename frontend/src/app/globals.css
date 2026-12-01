@@ -4,8 +4,12 @@
 
 :root { color-scheme: light; }
 * { box-sizing: border-box; }
-body { margin: 0; background: #f5f8fc; color: #102A43; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
-.card { border: 1px solid #e6edf5; border-radius: 16px; background: white; box-shadow: 0 8px 24px rgba(16,42,67,.05); }
-.input { width: 100%; border: 1px solid #d5e0ea; border-radius: 10px; padding: 11px 12px; background: white; outline: none; }
-.input:focus { border-color: #246BFD; box-shadow: 0 0 0 3px rgba(36,107,253,.1); }
-.btn { border-radius: 10px; padding: 10px 14px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+body { margin: 0; background: #f8fafc; color: #0b1c30; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-feature-settings: "tnum" 1; }
+.card { border: 1px solid #e2e8f0; border-radius: 12px; background: #fff; box-shadow: 0 1px 3px rgba(15,41,74,.04), 0 1px 2px -1px rgba(15,41,74,.04); }
+.input { width: 100%; height: 40px; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 12px; background: white; outline: none; color: #0b1c30; font-size: 14px; }
+.input:focus { border-color: #0284c7; box-shadow: 0 0 0 3px rgba(2,132,199,.15); }
+.btn { min-height: 40px; border-radius: 8px; padding: 9px 14px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: .15s ease; }
+.btn-primary { background: #0f294a; color: white; }
+.btn-primary:hover { background: #1e3a5f; }
+.btn-secondary { background: #0284c7; color: white; }
+.btn-secondary:hover { background: #0369a1; }

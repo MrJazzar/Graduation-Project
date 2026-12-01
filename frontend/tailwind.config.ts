@@ -5,9 +5,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        navy: "#102A43",
-        medical: "#246BFD",
-        cyan: "#22B8CF",
+        navy: "#0F294A",
+        medical: "#0284C7",
+        cyan: "#0D9488",
+        canvas: "#F8FAFC",
+        ink: "#0B1C30",
       },
     },
   },
