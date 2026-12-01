@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: mednexa
+      POSTGRES_USER: mednexa
+      POSTGRES_PASSWORD: mednexa
+    volumes:
+      - mednexa-db:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://mednexa:mednexa@db:5432/mednexa
+      SQLITE_DATABASE_URL: sqlite:///./mednexa.db
+      USE_MOCK_RADIOLOGY: "true"
+      USE_MOCK_CHATBOT: "true"
+      JWT_SECRET: change-this-in-production
+    depends_on:
+      - db
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./storage:/app/storage
+  frontend:
+    build: ./frontend
+    environment:
+      NEXT_PUBLIC_API_URL: ""
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  mednexa-db:
