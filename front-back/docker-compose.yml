@@ -1,0 +1,46 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: mednexa
+      POSTGRES_USER: mednexa
+      POSTGRES_PASSWORD: mednexa
+    volumes:
+      - mednexa-db:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mednexa -d mednexa"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://mednexa:mednexa@db:5432/mednexa
+      SQLITE_DATABASE_URL: sqlite:///./mednexa.db
+      USE_MOCK_RADIOLOGY: "true"
+      USE_MOCK_CHATBOT: "${USE_MOCK_CHATBOT:-false}"
+      AGENTROUTER_API_KEY: "${AGENTROUTER_API_KEY}"
+      CHROMA_DB_PATH: "/chatbot/storage/chroma_db"
+      JWT_SECRET: change-this-in-production
+    command: ["sh", "-c", "python -m app.seed && exec uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./storage:/app/storage
+      - ../Chat_bot:/chatbot:ro
+  frontend:
+    build: ./frontend
+    environment:
+      NEXT_PUBLIC_API_URL: ""
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  mednexa-db:

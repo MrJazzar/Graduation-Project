@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-container":"#0f294a","on-background":"#0b1c30","secondary-fixed":"#cce5ff","secondary-container":"#5bb8fe","primary-fixed-dim":"#b0c8f1","secondary-fixed-dim":"#93ccff","surface-variant":"#d3e4fe","tertiary":"#001815","on-surface-variant":"#44474e","inverse-on-surface":"#eaf1ff","on-error":"#ffffff","surface-container":"#e5eeff","surface-tint":"#485f83","error":"#ba1a1a","background":"#f8f9ff","on-primary":"#ffffff","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","primary-fixed":"#d5e3ff","on-tertiary-fixed-variant":"#005049","on-secondary-fixed":"#001d31","on-primary-fixed-variant":"#30476a","on-primary-fixed":"#001b3b","surface":"#f8f9ff","on-primary-container":"#7a91b7","outline":"#74777f","primary":"#00142f","outline-variant":"#c4c6cf","surface-dim":"#cbdbf5","surface-container-low":"#eff4ff","on-surface":"#0b1c30","on-tertiary-container":"#28a094","on-tertiary":"#ffffff","inverse-primary":"#b0c8f1","on-tertiary-fixed":"#00201d","surface-container-highest":"#d3e4fe","inverse-surface":"#213145","secondary":"#006398","on-secondary-container":"#00476e","on-error-container":"#93000a","tertiary-fixed-dim":"#6bd8cb","error-container":"#ffdad6","tertiary-container":"#002f2a","on-secondary-fixed-variant":"#004b73","surface-container-high":"#dce9ff","tertiary-fixed":"#89f5e7","surface-bright":"#f8f9ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"2rem","space-lg":"1.5rem","space-xl":"2.5rem","gutter-sm":"1rem","gutter":"1.5rem","space-xs":"0.25rem","margin-sm":"1rem","space-md":"1rem","space-sm":"0.5rem"},"fontFamily":{"label-sm":["Inter"],"body-sm":["Inter"],"headline-xl":["Plus Jakarta Sans"],"body-md":["Inter"],"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"title-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-lg":["Inter"],"data-mono":["Inter"],"title-md":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"label-md":["Inter"]},"fontSize":{"label-sm":["11px",{"lineHeight":"14px","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-xl":["36px",{"lineHeight":"44px","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"600"}],"title-lg":["18px",{"lineHeight":"24px","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"data-mono":["13px",{"lineHeight":"18px","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"22px","fontWeight":"600"}],"headline-lg-mobile":["22px",{"lineHeight":"30px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col flex-1 overflow-y-auto"><div class="h-16 flex items-center gap-space-sm px-space-md bg-surface-container-low"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-secondary-container text-[22px]">radiology</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-primary tracking-tight leading-none">MedNexa</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-0.5">Clinical Core</span></div></div><div class="px-space-md py-space-sm"><div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider px-space-sm mb-space-xs">Clinical Workflows</div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-title-md rounded-lg"><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 transition-colors bg-primary-container text-on-primary font-title-md rounded-lg" data-path="clinical-overview" href="#"><span class="material-symbols-outlined text-[20px]">space_dashboard</span><span>Clinical Overview</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="my-patients" href="#"><span class="material-symbols-outlined text-[20px]">personal_injury</span><span>My Patients</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="radiology-and-dicom-viewer" href="#"><span class="material-symbols-outlined text-[20px]">view_in_ar</span><span>Radiology &amp; DICOM Viewer</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="medical-reports" href="#"><span class="material-symbols-outlined text-[20px]">clinical_notes</span><span>Medical Reports</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="clinical-ai-assistant" href="#"><span class="material-symbols-outlined text-[20px]">neurology</span><span>Clinical AI Assistant</span></a></nav></div><div class="px-space-md py-space-sm"><div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider px-space-sm mb-space-xs">Governance &amp; Controls</div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-title-md rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="admin-governance" href="#"><span class="material-symbols-outlined text-[20px]">policy</span><span>Admin Governance</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="settings-and-audit" href="#"><span class="material-symbols-outlined text-[20px]">verified_user</span><span>Settings &amp; Audit</span></a></nav></div></div><div class="p-space-sm m-space-sm bg-surface-container rounded-lg"><div class="flex items-center gap-space-sm"><div class="relative flex-shrink-0"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[20px]">medical_services</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-secondary rounded-full ring-2 ring-surface-container"></span></div><div class="flex flex-col min-w-0 flex-1"><span class="font-title-md text-title-md text-primary truncate leading-tight">Dr. Sarah Jenkins</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Radiology Lead</span></div><button class="text-on-surface-variant hover:text-on-surface p-1 rounded hover:bg-surface-container-high transition-colors" title="Switch Account or Sign Out" type="button"><span class="material-symbols-outlined text-[20px]">more_vert</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-gutter"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-[20px]">search</span><input class="w-full h-10 pl-10 pr-space-md bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-lg shadow-[0_1px_3px_0_rgba(15,41,74,0.04)] focus:outline-none focus:ring-2 focus:ring-secondary transition-all" placeholder="Search patients, scans, study UID (DICOM)..." type="text"/></div><div class="hidden xl:flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container font-data-mono text-data-mono text-on-primary-fixed-variant whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span><span>MOCK AI ACTIVE • v1.2.0-grad</span></div></div><div class="flex items-center gap-space-md"><div class="hidden lg:flex items-center gap-space-xs"><button class="h-10 px-space-md bg-secondary text-on-secondary rounded-lg font-title-md text-title-md flex items-center gap-1.5 hover:bg-on-secondary-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">upload_file</span><span>New Scan</span></button><button class="h-10 px-space-md bg-primary-container text-on-primary rounded-lg font-title-md text-title-md flex items-center gap-1.5 hover:bg-primary transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">edit_document</span><span>Draft Report</span></button></div><div class="h-6 w-px bg-surface-container-high"></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Notifications" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight">Attending MD</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Clinical Super</span></div></div></div></header><main class="w-full pt-16 bg-surface px-gutter py-space-md max-w-[1600px] mx-auto min-h-[calc(100vh-4rem)]"><div class="flex flex-col w-full gap-space-lg pb-space-xl">
+<!-- TOP CONTEXT & WELCOME STRIP -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-sm">
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-surface-container/60 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md relative z-10">
+<!-- Clinician Greeting & Identity -->
+<div class="flex items-start gap-space-md">
+<div class="relative shrink-0">
+<img class="w-14 h-14 rounded-xl object-cover ring-2 ring-surface-container-high shadow-sm" data-alt="Professional clinical headshot of Dr. Sarah Jenkins, female physician in lab coat with subtle stethoscope, calm neutral expression, soft hospital architectural lighting, crisp high definition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuvG7f5hasGYGVqm8Mb8fJlc3PEIAWgUWMAT24ABXkrI9uTdoilPsfGwXT-8bJGTzkCxTd0CWiaLZboorjy5T0dGG-H6uZvLFsl6qiVqUCLQq0FXgIv-m7AbaSrJejWQSnKABzHKMVcFnrFZlO3KO3xs6Xjkbzw8NG4FReZCP9tlI6h45_bD2xhLBvnqgJbAmGJOMNEOiwOdRl96YuMP5XvaKjn_Ey8UUnMjCezsU"/>
+<span class="absolute -bottom-1 -right-1 w-4 h-4 bg-tertiary-container rounded-full ring-2 ring-surface-container-lowest flex items-center justify-center" title="Online &amp; Active">
+<span class="w-1.5 h-1.5 bg-tertiary-fixed rounded-full animate-ping"></span>
+</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-space-xs">
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">Good morning, Dr. Sarah Jenkins, MD</h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-label-sm tracking-wide">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span>
+              ON CALL
+            </span>
+</div>
+<div class="flex flex-wrap items-center gap-2 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="font-title-md text-primary font-medium">Attending Pulmonology &amp; Radiology</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">calendar_today</span>Wednesday, Oct 24, 2024</span>
+<span>•</span>
+<span class="font-data-mono text-data-mono text-secondary">NICU / Trauma Station A3</span>
+</div>
+</div>
+</div>
+<!-- Clinical Quick Actions Hub -->
+<div class="flex flex-wrap items-center gap-space-xs self-start lg:self-center">
+<button class="h-10 px-3.5 bg-primary-container text-on-primary rounded-lg font-title-md text-title-md flex items-center gap-1.5 hover:bg-primary shadow-sm transition-all hover:scale-[1.01] active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">upload_file</span>
+<span>Upload Scan</span>
+</button>
+<button class="h-10 px-3.5 bg-secondary text-on-secondary rounded-lg font-title-md text-title-md flex items-center gap-1.5 hover:bg-on-secondary-container shadow-sm transition-all hover:scale-[1.01] active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[18px]">edit_document</span>
+<span>Draft Report</span>
+</button>
+<button class="h-10 px-3.5 bg-surface-container text-on-surface rounded-lg font-title-md text-title-md flex items-center gap-1.5 hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">neurology</span>
+<span>AI Copilot</span>
+</button>
+<div class="relative">
+<button class="h-10 px-3 bg-surface-container-low text-on-surface-variant hover:text-on-surface rounded-lg font-body-md text-body-md flex items-center gap-1.5 hover:bg-surface-container transition-colors" id="filterDropdownBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>Filter</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- KEY CLINICAL METRICS (4 CARDS) -->
+<section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- Metric 1: Assigned Patients -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Active Clinical Roster</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">48</span>
+<span class="inline-flex items-center text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+              +3 this wk
+            </span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">patient_list</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="truncate">Pulmonary &amp; Neuro cases</span>
+<span class="font-data-mono text-data-mono text-primary font-semibold">12 Acute</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1 mt-2 overflow-hidden">
+<div class="bg-secondary h-1 rounded-full" style="width: 78%"></div>
+</div>
+</div>
+<!-- Metric 2: Pending Diagnostic Reports -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Pending Reports</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">6</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span>
+              2 Urgent
+            </span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-error-container/40 flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[22px]">assignment_late</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>SLA breach countdown</span>
+<span class="font-data-mono text-data-mono text-error font-semibold">&lt; 38 min</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1 mt-2 overflow-hidden">
+<div class="bg-error h-1 rounded-full" style="width: 66%"></div>
+</div>
+</div>
+<!-- Metric 3: Radiology Studies Today -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Radiology Studies Today</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">14</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">queued</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">view_in_ar</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex flex-wrap gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-data-mono text-data-mono text-primary font-medium">8 CT</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-data-mono text-data-mono text-primary font-medium">5 X-Ray</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-data-mono text-data-mono text-primary font-medium">1 MRI</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1 mt-2 overflow-hidden">
+<div class="bg-secondary-container h-1 rounded-full" style="width: 82%"></div>
+</div>
+</div>
+<!-- Metric 4: AI Diagnostic Agreement -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">AI Diagnostic Agreement</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl text-tertiary-container font-bold">94.2%</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-medium">Avg Concurrence</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-tertiary-container/10 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="truncate">Golden standard audit</span>
+<span class="font-data-mono text-data-mono text-on-tertiary-container font-semibold">±0.8% sigma</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1 mt-2 overflow-hidden">
+<div class="bg-tertiary-container h-1 rounded-full" style="width: 94%"></div>
+</div>
+</div>
+</section>
+<!-- MAIN DUAL-COLUMN CLINICAL WORKSTATION -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN: Priority Diagnostic Queue & Studies (65% -> col-span-8 approx 66.6%) -->
+<div class="lg:col-span-8 flex flex-col gap-space-md min-w-0">
+<!-- Worklist Filter Card Container -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<!-- Queue Header & Tab Navigation -->
+<div class="p-space-md bg-surface-container-lowest flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="tab-btn px-3 py-1.5 rounded font-label-md text-label-md bg-surface-container-lowest text-primary shadow-xs font-semibold flex items-center gap-1.5" type="button">
+<span>Priority Scans</span>
+<span class="px-1.5 py-0.2 rounded-full bg-error-container text-on-error-container text-label-sm font-bold">3 Urgent</span>
+</button>
+<button class="tab-btn px-3 py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span>All Studies</span>
+<span class="font-data-mono text-data-mono text-[11px] text-on-surface-variant">(14)</span>
+</button>
+<button class="tab-btn px-3 py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span>Completed Today</span>
+<span class="font-data-mono text-data-mono text-[11px] text-on-surface-variant">(8)</span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-2.5 top-2 text-on-surface-variant text-[16px]">filter_list</span>
+<input class="h-8 pl-8 pr-3 text-body-sm font-body-sm bg-surface-container rounded-lg focus:outline-none focus:ring-1 focus:ring-secondary w-44 transition-all" placeholder="Filter patient or UID..." type="text"/>
+</div>
+<button class="h-8 px-3 bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-md text-label-md rounded-lg flex items-center gap-1 transition-colors whitespace-nowrap" type="button">
+<span class="material-symbols-outlined text-[16px]">done_all</span>
+<span>Batch Sign All</span>
+</button>
+</div>
+</div>
+<!-- Case Item 1: Robert Chen (Urgent Chest PA) -->
+<article class="p-space-md bg-surface-container-lowest hover:bg-surface-container-low/40 transition-colors">
+<div class="flex flex-col md:flex-row gap-space-md">
+<!-- DICOM Scan Visual Preview Thumbnail -->
+<div class="relative shrink-0 w-full md:w-36 h-36 rounded-lg overflow-hidden bg-primary shadow-inner group">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="High resolution clinical Chest PA X-ray showing dense white consolidation in right lower pulmonary lobe, hyperlucent lung fields, distinct cardiac silhouette, dark medical DICOM monochrome radiography aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7RXeT5r261bxA0HqBYfe-rugJlb4weSuCIRlHQiXXeQKWdA-7IrO1LIHJVYFcQS4nATOzkZBfxmYoycB56qJOfhJU1FsQ0595QcpuWH2oTB8eoyCZrl4_7BZrBa7Fv743b_YpNhnw-X4a40Z1O7kjxFFFlU78l19oN1HGvmFG-sWd5VIboGsd9Qu6l2MmEm7Iddt1pBaGh2N0F3yFNkoCdKCv5_HTkfOYRe1_QKc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent pointer-events-none"></div>
+<span class="absolute bottom-1.5 left-2 font-data-mono text-[10px] text-on-primary uppercase tracking-wider bg-primary/70 px-1 rounded">CXR PA • 1024px</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span>
+<button class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-primary-container/60 backdrop-blur-xs transition-opacity text-on-primary font-label-sm text-label-sm gap-1" type="button">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span> Inspect
+              </button>
+</div>
+<!-- Patient & AI Hypothesis Body -->
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-title-md text-title-md text-primary font-bold">Robert Chen</h2>
+<span class="font-data-mono text-data-mono text-on-surface-variant font-medium">54M • #PX-8821</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span>
+                        CRITICAL URGENT
+                      </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Chest X-Ray PA • Protocol: Dyspnea, hemoptysis triage • Ref Dr. L. Morales</p>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm bg-surface-container px-2 py-1 rounded">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span>Received 24m ago</span>
+</div>
+</div>
+<!-- AI Inference Findings Pillbox -->
+<div class="mt-2.5 p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<div class="w-6 h-6 rounded bg-secondary/15 flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">neurology</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">AI Screening Hypothesis (Simulated MONAI)</span>
+<span class="font-data-mono text-data-mono text-[11px] text-primary font-semibold bg-secondary-fixed/50 px-1.5 rounded">91% Confidence</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mt-0.5 leading-snug">
+                      Suspected <strong class="text-error font-semibold">Right Lower Lobe Consolidation</strong>. Mild lateral pleural thickening noted. Recommend correlation with clinical sputum cultures.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Action Row -->
+<div class="mt-3 flex flex-wrap items-center justify-between gap-2 pt-2">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">history</span>
+<span>Prior study: 2023-04-12 (Resolved pneumonia)</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="h-8 px-2.5 bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md rounded flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">compare</span>
+<span>Compare Prior</span>
+</button>
+<button class="h-8 px-2.5 bg-secondary-container hover:bg-secondary-fixed text-on-secondary-container font-label-md text-label-md rounded flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+<span>Open in DICOM</span>
+</button>
+<button class="h-8 px-3 bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md rounded flex items-center gap-1 shadow-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">draw</span>
+<span>Review &amp; Sign Report</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Divider line using surface color shift -->
+<div class="h-px bg-surface-container-high w-full"></div>
+<!-- Case Item 2: Elena Rostova (Brain MRI) -->
+<article class="p-space-md bg-surface-container-lowest hover:bg-surface-container-low/40 transition-colors">
+<div class="flex flex-col md:flex-row gap-space-md">
+<!-- DICOM Scan Visual Preview Thumbnail -->
+<div class="relative shrink-0 w-full md:w-36 h-36 rounded-lg overflow-hidden bg-primary shadow-inner group">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="High contrast Brain MRI T1 axial slice scan showing detailed cerebral cortex, symmetrical ventricles, crisp grey and white matter differentiation, deep clinical diagnostic scan aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxR8PzEp_q6bCXUIGFTh-kUOgZ0yL2BYvhW5LGQUrmscjfxMtQktBIAsX_uGivooFApn9bwn61UgWcjf3pX7xbfkhffMx4jYlR1_-NIvzWkXVDfgtVcAxVpUpWUqQPTK1t9jDDQPAMAKCMEc9cArpUnpbuRldrFbDFzLh9gANqCU7N6cW2Ziez71qZtBdBq2DMpwZRCBJT9coFe8KVckUmkJzhkcBEGo44gODDVWU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent pointer-events-none"></div>
+<span class="absolute bottom-1.5 left-2 font-data-mono text-[10px] text-on-primary uppercase tracking-wider bg-primary/70 px-1 rounded">MRI T1 AXIAL</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary-container"></span>
+<button class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-primary-container/60 backdrop-blur-xs transition-opacity text-on-primary font-label-sm text-label-sm gap-1" type="button">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span> Inspect
+              </button>
+</div>
+<!-- Patient & AI Hypothesis Body -->
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-title-md text-title-md text-primary font-bold">Elena Rostova</h2>
+<span class="font-data-mono text-data-mono text-on-surface-variant font-medium">42F • #PX-8834</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                        PENDING ATTENDING
+                      </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Brain MRI T1 Axial w/o contrast • Indications: Atypical persistent migraine</p>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm bg-surface-container px-2 py-1 rounded">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span>Received 1h 12m ago</span>
+</div>
+</div>
+<!-- AI Inference Findings Pillbox -->
+<div class="mt-2.5 p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<div class="w-6 h-6 rounded bg-tertiary-container/15 flex items-center justify-center text-tertiary-container shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-tertiary-container font-bold">AI Screening: Unremarkable (Auto-Screened)</span>
+<span class="font-data-mono text-data-mono text-[11px] text-tertiary-container font-semibold bg-tertiary-fixed/40 px-1.5 rounded">96% Confidence</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mt-0.5 leading-snug">
+                      Normal anatomical morphology. No acute intracranial hemorrhage, midline shift, or mass effect detected. Ventricular sizes within normal limits.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Action Row -->
+<div class="mt-3 flex flex-wrap items-center justify-between gap-2 pt-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Slice stack: 148 frames verified</span>
+<div class="flex items-center gap-2">
+<button class="h-8 px-2.5 bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md rounded flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Full Review</span>
+</button>
+<button class="h-8 px-3 bg-secondary text-on-secondary hover:bg-on-secondary-container font-label-md text-label-md rounded flex items-center gap-1 shadow-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">task_alt</span>
+<span>Quick Approve</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Divider line using surface color shift -->
+<div class="h-px bg-surface-container-high w-full"></div>
+<!-- Case Item 3: Marcus Vance (Chest CT Angiography) -->
+<article class="p-space-md bg-surface-container-lowest hover:bg-surface-container-low/40 transition-colors">
+<div class="flex flex-col md:flex-row gap-space-md">
+<!-- Thumbnail Visual -->
+<div class="relative shrink-0 w-full md:w-36 h-36 rounded-lg overflow-hidden bg-primary shadow-inner group">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Chest CT Angiography transversal cross section depicting pulmonary arteries and aorta with radiocontrast dye filling vascular trees, clinical hospital diagnostic imagery style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz82eyoMGrNmlHC43tnpE0mV6_v4zfsCTpUCL5p0_deU3d_hp5qsefdQSiuw0FWRxibS8XpFJtSnISSM7caE3DMvw4aHcjcMtZbMGeOEwd9IGX0ZFJ6dN6I1Sifyx33VG6hA_OlUVRJJas6XDwMqEXp-in761bk_TH9Cx4K4iZeMFxOOYA_BS5Ycxp1QdJB4eQUe2_b2wtypomPdcznEWOBxbBGlFWgnVz-yuBFXU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent pointer-events-none"></div>
+<span class="absolute bottom-1.5 left-2 font-data-mono text-[10px] text-on-primary uppercase tracking-wider bg-primary/70 px-1 rounded">CTA CHEST</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary-fixed-dim"></span>
+<button class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-primary-container/60 backdrop-blur-xs transition-opacity text-on-primary font-label-sm text-label-sm gap-1" type="button">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span> Inspect
+              </button>
+</div>
+<!-- Patient & AI Hypothesis Body -->
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-title-md text-title-md text-primary font-bold">Marcus Vance</h2>
+<span class="font-data-mono text-data-mono text-on-surface-variant font-medium">61M • #PX-8819</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-variant text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                        DRAFT IN PROGRESS
+                      </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Chest CT Angiography w/ IV Contrast • Rule out Pulmonary Embolism</p>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm bg-surface-container px-2 py-1 rounded">
+<span class="material-symbols-outlined text-[14px]">edit_note</span>
+<span>Last edited 35m ago</span>
+</div>
+</div>
+<!-- Drafted Radiologist Impression snippet -->
+<div class="mt-2.5 p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<div class="w-6 h-6 rounded bg-primary/10 flex items-center justify-center text-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">edit_document</span>
+</div>
+<div class="min-w-0 flex-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Your Saved Diagnostic Impression:</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-0.5 leading-snug italic font-medium">
+                      “Mild cardiomegaly noted with borderline left ventricular dilation. Main pulmonary artery trunk and segmentals patent; no pulmonary embolism identified.”
+                    </p>
+</div>
+</div>
+</div>
+<!-- Action Row -->
+<div class="mt-3 flex flex-wrap items-center justify-between gap-2 pt-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Co-signed resident: Dr. Kevin Patel</span>
+<div class="flex items-center gap-2">
+<button class="h-8 px-2.5 bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md rounded flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_outline</span>
+<span>Discard Draft</span>
+</button>
+<button class="h-8 px-3.5 bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md rounded flex items-center gap-1 shadow-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+<span>Continue Draft</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<!-- RIGHT COLUMN: Clinical Schedule & Live AI Copilot Triage (35% -> col-span-4 approx 33.3%) -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<!-- Today's Patient Consultations Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">calendar_month</span>
+<h2 class="font-title-md text-title-md text-primary font-bold">Today's Consultations</h2>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-primary font-semibold">3 Scheduled</span>
+</div>
+<div class="flex flex-col gap-space-sm mt-3">
+<!-- Consult Item 1 -->
+<div class="p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-data-mono text-data-mono text-secondary font-bold text-xs bg-surface-container-lowest px-2 py-0.5 rounded shadow-2xs">09:30 AM</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">meeting_room</span> In-Clinic Rm 302
+              </span>
+</div>
+<div>
+<div class="font-title-md text-title-md text-primary font-semibold">David Kim</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Post-Op Thoracotomy Follow-up • Incision healing assessment</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<a class="text-secondary hover:text-on-secondary-container font-label-md text-label-md flex items-center gap-0.5 font-semibold" href="#">
+<span>Open EHR Chart</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</a>
+<span class="font-data-mono text-[11px] text-tertiary-container font-medium">Prepped • Labs Ready</span>
+</div>
+</div>
+<!-- Consult Item 2: Telehealth -->
+<div class="p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col gap-2 border-l-2 border-secondary">
+<div class="flex items-center justify-between">
+<span class="font-data-mono text-data-mono text-secondary font-bold text-xs bg-surface-container-lowest px-2 py-0.5 rounded shadow-2xs">11:00 AM</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-0.5 rounded-full font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Telehealth Link
+              </span>
+</div>
+<div>
+<div class="font-title-md text-title-md text-primary font-semibold">Maria Rodriguez</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Radiology review &amp; nocturnal hypoxemia symptom evaluation</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<button class="h-7 px-3 bg-secondary text-on-secondary hover:bg-on-secondary-container font-label-sm text-label-sm rounded flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[14px]">videocam</span>
+<span>Join Telehealth</span>
+</button>
+<span class="font-data-mono text-[11px] text-on-surface-variant">Link active in 1h</span>
+</div>
+</div>
+<!-- Consult Item 3 -->
+<div class="p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-data-mono text-data-mono text-on-surface-variant font-bold text-xs bg-surface-container-lowest px-2 py-0.5 rounded shadow-2xs">02:15 PM</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">science</span> Pulmonary Lab B
+              </span>
+</div>
+<div>
+<div class="font-title-md text-title-md text-primary font-semibold">Arthur Pendelton</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chronic COPD Spirometry • FEV1/FVC trajectory baseline</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<a class="text-secondary hover:text-on-secondary-container font-label-md text-label-md flex items-center gap-0.5 font-semibold" href="#">
+<span>View Historical PFT</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</a>
+<span class="font-data-mono text-[11px] text-on-surface-variant">PFT Scheduled</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Live AI Copilot Status & Interactive Triage Widget -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-3 relative overflow-hidden">
+<!-- Header & Mock AI disclaimer badge -->
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shadow-xs">
+<span class="material-symbols-outlined text-[20px] text-secondary-container">neurology</span>
+</div>
+<div>
+<div class="font-title-md text-title-md text-primary font-bold">MedNexa AI Copilot</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">MONAI v1.2 • Active Listener</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container font-data-mono text-[10px] text-on-surface-variant uppercase tracking-wider font-semibold">
+            Mock AI Active
+          </span>
+</div>
+<!-- Diagnostic Insight Preview Banner -->
+<div class="p-3 rounded-lg bg-surface-container-low text-primary flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[16px]">lightbulb</span>
+<span>CLINICAL PATTERN ALERT</span>
+</div>
+<p class="font-body-sm text-body-sm leading-snug text-on-surface">
+            Patient <strong>Robert Chen (#PX-8821)</strong> exhibits right lobe opacity corresponding to a 14% decrease in SpO2 recorded in triage telemetry. Prior pneumonia at same segment documented 18 months ago.
+          </p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-data-mono text-data-mono text-[11px] text-on-surface-variant">Recommended Action: Check Procalcitonin</span>
+</div>
+</div>
+<!-- Quick Query Input Box with Simulated Interaction -->
+<div class="flex flex-col gap-2 pt-1">
+<div class="relative">
+<input class="w-full h-10 pl-3.5 pr-10 bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-all placeholder:text-on-surface-variant/70 text-sm" id="aiCopilotInput" placeholder="Ask Copilot regarding today's scans..." type="text"/>
+<button class="absolute right-1.5 top-1.5 w-7 h-7 bg-primary text-on-primary rounded flex items-center justify-center hover:bg-primary-container transition-colors shadow-2xs" id="aiCopilotSubmit" title="Send Clinical Query" type="button">
+<span class="material-symbols-outlined text-[16px]">send</span>
+</button>
+</div>
+<!-- Suggested Quick Prompts Chips -->
+<div class="flex flex-wrap gap-1.5">
+<button class="copilot-chip px-2 py-1 bg-surface-container hover:bg-surface-container-high rounded text-on-surface-variant font-label-sm text-label-sm transition-colors text-left truncate max-w-full" type="button">
+              “Summarize Chen's prior CXR”
+            </button>
+<button class="copilot-chip px-2 py-1 bg-surface-container hover:bg-surface-container-high rounded text-on-surface-variant font-label-sm text-label-sm transition-colors text-left truncate max-w-full" type="button">
+              “Compare Rostova MRI vs normal”
+            </button>
+</div>
+</div>
+<!-- Diagnostic Confidence Meter Chart (Inline SVG) -->
+<div class="pt-2 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-tertiary-container"></span> Model Health: Low Latency (142ms)</span>
+<span class="font-data-mono text-data-mono text-[11px]">PyTorch Runtime</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  (function () {
+    // Interactive Tab switching micro-interaction
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', function () {
+        tabButtons.forEach(b => {
+          b.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-xs', 'font-semibold');
+          b.classList.add('text-on-surface-variant');
+        });
+        this.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-xs', 'font-semibold');
+        this.classList.remove('text-on-surface-variant');
+      });
+    });
+
+    // Copilot quick prompt populating input
+    const copilotChips = document.querySelectorAll('.copilot-chip');
+    const copilotInput = document.getElementById('aiCopilotInput');
+    const copilotSubmit = document.getElementById('aiCopilotSubmit');
+
+    copilotChips.forEach(chip => {
+      chip.addEventListener('click', function () {
+        const cleaned = this.innerText.replace(/["“”]/g, '').trim();
+        if (copilotInput) {
+          copilotInput.value = cleaned;
+          copilotInput.focus();
+        }
+      });
+    });
+
+    if (copilotSubmit && copilotInput) {
+      copilotSubmit.addEventListener('click', function () {
+        if (!copilotInput.value.trim()) return;
+        const originalVal = copilotInput.value;
+        copilotInput.value = 'Analyzing clinical cohort data...';
+        copilotInput.disabled = true;
+        setTimeout(() => {
+          copilotInput.value = '';
+          copilotInput.placeholder = 'Inference ready: Suspected right basal opacity matches 2023 CXR.';
+          copilotInput.disabled = false;
+        }, 800);
+      });
+    }
+  })();
+</script></main></div></body></html>

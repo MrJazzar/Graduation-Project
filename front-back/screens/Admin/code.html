@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-container":"#0f294a","on-background":"#0b1c30","secondary-fixed":"#cce5ff","secondary-container":"#5bb8fe","primary-fixed-dim":"#b0c8f1","secondary-fixed-dim":"#93ccff","surface-variant":"#d3e4fe","tertiary":"#001815","on-surface-variant":"#44474e","inverse-on-surface":"#eaf1ff","on-error":"#ffffff","surface-container":"#e5eeff","surface-tint":"#485f83","error":"#ba1a1a","background":"#f8f9ff","on-primary":"#ffffff","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","primary-fixed":"#d5e3ff","on-tertiary-fixed-variant":"#005049","on-secondary-fixed":"#001d31","on-primary-fixed-variant":"#30476a","on-primary-fixed":"#001b3b","surface":"#f8f9ff","on-primary-container":"#7a91b7","outline":"#74777f","primary":"#00142f","outline-variant":"#c4c6cf","surface-dim":"#cbdbf5","surface-container-low":"#eff4ff","on-surface":"#0b1c30","on-tertiary-container":"#28a094","on-tertiary":"#ffffff","inverse-primary":"#b0c8f1","on-tertiary-fixed":"#00201d","surface-container-highest":"#d3e4fe","inverse-surface":"#213145","secondary":"#006398","on-secondary-container":"#00476e","on-error-container":"#93000a","tertiary-fixed-dim":"#6bd8cb","error-container":"#ffdad6","tertiary-container":"#002f2a","on-secondary-fixed-variant":"#004b73","surface-container-high":"#dce9ff","tertiary-fixed":"#89f5e7","surface-bright":"#f8f9ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"2rem","space-lg":"1.5rem","space-xl":"2.5rem","gutter-sm":"1rem","gutter":"1.5rem","space-xs":"0.25rem","margin-sm":"1rem","space-md":"1rem","space-sm":"0.5rem"},"fontFamily":{"label-sm":["Inter"],"body-sm":["Inter"],"headline-xl":["Plus Jakarta Sans"],"body-md":["Inter"],"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"title-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-lg":["Inter"],"data-mono":["Inter"],"title-md":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"label-md":["Inter"]},"fontSize":{"label-sm":["11px",{"lineHeight":"14px","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-xl":["36px",{"lineHeight":"44px","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"600"}],"title-lg":["18px",{"lineHeight":"24px","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"data-mono":["13px",{"lineHeight":"18px","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"22px","fontWeight":"600"}],"headline-lg-mobile":["22px",{"lineHeight":"30px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col flex-1 overflow-y-auto"><div class="h-16 flex items-center gap-space-sm px-space-md bg-surface-container-low"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-secondary-container text-[22px]">radiology</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-primary tracking-tight leading-none">MedNexa</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-0.5">Clinical Core</span></div></div><div class="px-space-md py-space-sm"><div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider px-space-sm mb-space-xs">Clinical Workflows</div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-title-md rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="clinical-overview" href="#"><span class="material-symbols-outlined text-[20px]">space_dashboard</span><span>Clinical Overview</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="my-patients" href="#"><span class="material-symbols-outlined text-[20px]">personal_injury</span><span>My Patients</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="radiology-and-dicom-viewer" href="#"><span class="material-symbols-outlined text-[20px]">view_in_ar</span><span>Radiology &amp; DICOM Viewer</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="medical-reports" href="#"><span class="material-symbols-outlined text-[20px]">clinical_notes</span><span>Medical Reports</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="clinical-ai-assistant" href="#"><span class="material-symbols-outlined text-[20px]">neurology</span><span>Clinical AI Assistant</span></a></nav></div><div class="px-space-md py-space-sm"><div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider px-space-sm mb-space-xs">Governance &amp; Controls</div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-title-md rounded-lg"><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 transition-colors bg-primary-container text-on-primary font-title-md rounded-lg" data-path="admin-governance" href="#"><span class="material-symbols-outlined text-[20px]">policy</span><span>Admin Governance</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="settings-and-audit" href="#"><span class="material-symbols-outlined text-[20px]">verified_user</span><span>Settings &amp; Audit</span></a></nav></div></div><div class="p-space-sm m-space-sm bg-surface-container rounded-lg"><div class="flex items-center gap-space-sm"><div class="relative flex-shrink-0"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[20px]">medical_services</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-secondary rounded-full ring-2 ring-surface-container"></span></div><div class="flex flex-col min-w-0 flex-1"><span class="font-title-md text-title-md text-primary truncate leading-tight">Dr. Sarah Jenkins</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Radiology Lead</span></div><button class="text-on-surface-variant hover:text-on-surface p-1 rounded hover:bg-surface-container-high transition-colors" title="Switch Account or Sign Out" type="button"><span class="material-symbols-outlined text-[20px]">more_vert</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-gutter"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-[20px]">search</span><input class="w-full h-10 pl-10 pr-space-md bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-lg shadow-[0_1px_3px_0_rgba(15,41,74,0.04)] focus:outline-none focus:ring-2 focus:ring-secondary transition-all" placeholder="Search patients, scans, study UID (DICOM)..." type="text"/></div><div class="hidden xl:flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container font-data-mono text-data-mono text-on-primary-fixed-variant whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span><span>MOCK AI ACTIVE • v1.2.0-grad</span></div></div><div class="flex items-center gap-space-md"><div class="hidden lg:flex items-center gap-space-xs"><button class="h-10 px-space-md bg-secondary text-on-secondary rounded-lg font-title-md text-title-md flex items-center gap-1.5 hover:bg-on-secondary-container transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">upload_file</span><span>New Scan</span></button><button class="h-10 px-space-md bg-primary-container text-on-primary rounded-lg font-title-md text-title-md flex items-center gap-1.5 hover:bg-primary transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">edit_document</span><span>Draft Report</span></button></div><div class="h-6 w-px bg-surface-container-high"></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Notifications" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight">Attending MD</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Clinical Super</span></div></div></div></header><main class="w-full pt-16 bg-surface px-gutter py-space-md max-w-[1600px] mx-auto min-h-[calc(100vh-4rem)]"><div class="flex flex-col w-full gap-space-lg">
+<!-- Operational Telemetry Hero Banner -->
+<section class="relative overflow-hidden rounded-xl bg-primary-container text-on-primary shadow-md p-space-md lg:p-space-lg">
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-secondary-container/10 blur-3xl pointer-events-none"></div>
+<div class="absolute right-1/3 bottom-0 w-64 h-64 rounded-full bg-secondary/15 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col xl:flex-row xl:items-center justify-between gap-space-md pb-space-md border-b border-surface-variant/20">
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-2.5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container font-data-mono text-data-mono shadow-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span class="font-semibold tracking-wide">ALL SYSTEMS OPERATIONAL</span>
+<span class="text-on-primary-container/80 text-label-sm font-label-sm">• v1.2.0-grad</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary-fixed font-data-mono text-label-sm">
+<span class="material-symbols-outlined text-[15px]">token</span>
+<span>MOCK AI ENGINE ACTIVE</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-variant/15 text-primary-fixed-dim font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px]">database</span>
+<span>Simulated Data Mode</span>
+</span>
+</div>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-on-primary-container font-body-sm text-body-sm pt-1">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary-container">dns</span>
+            Host: <strong class="text-on-primary font-data-mono">US-EAST-CLIN-01</strong> (Zone A-Primary)
+          </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary-container">shield_person</span>
+            Session: <strong class="text-on-primary">Alex Morgan</strong> (Chief IT Administrator)
+          </span>
+<span>•</span>
+<span class="text-on-primary-container/70 font-data-mono">UPTIME: 99.982% (41d 16h 04m)</span>
+</div>
+</div>
+<!-- Quick Platform Actions -->
+<div class="flex items-center gap-space-xs self-start xl:self-auto">
+<button class="h-9 px-3.5 bg-surface-variant/20 hover:bg-surface-variant/30 text-on-primary rounded-lg font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95" id="refreshTeleBtn">
+<span class="material-symbols-outlined text-[18px]">sync</span>
+<span>Sync Node</span>
+</button>
+<button class="h-9 px-3.5 bg-secondary hover:bg-on-secondary-container text-on-secondary rounded-lg font-label-md text-label-md flex items-center gap-1.5 transition-all shadow-sm active:scale-95">
+<span class="material-symbols-outlined text-[18px]">emergency_home</span>
+<span>Failover Standby</span>
+</button>
+</div>
+</div>
+<!-- Telemetry KPI Metrics (4 Cards) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md pt-space-md">
+<!-- Metric 1 -->
+<div class="bg-surface-container-lowest/10 backdrop-blur-md rounded-lg p-space-md flex flex-col justify-between hover:bg-surface-container-lowest/15 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Total System Users</span>
+<span class="material-symbols-outlined text-[20px] text-secondary-container">group</span>
+</div>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-lg text-headline-lg font-data-mono text-on-primary">1,428</span>
+<span class="inline-flex items-center text-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+            +12 this wk
+          </span>
+</div>
+<div class="w-full bg-surface-variant/20 h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-secondary-container h-full rounded-full" style="width: 78%"></div>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-surface-container-lowest/10 backdrop-blur-md rounded-lg p-space-md flex flex-col justify-between hover:bg-surface-container-lowest/15 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Verified Physicians</span>
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">stethoscope</span>
+</div>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-lg text-headline-lg font-data-mono text-on-primary">34</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-variant/30 text-surface-bright font-label-sm text-label-sm">
+            2 pending
+          </span>
+</div>
+<div class="flex items-center gap-1.5 text-on-primary-container font-body-sm text-body-sm mt-3">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span>
+<span>94.1% board-certified on file</span>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-surface-container-lowest/10 backdrop-blur-md rounded-lg p-space-md flex flex-col justify-between hover:bg-surface-container-lowest/15 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Registered Patients</span>
+<span class="material-symbols-outlined text-[20px] text-secondary-container">patient_list</span>
+</div>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-lg text-headline-lg font-data-mono text-on-primary">1,394</span>
+<span class="text-tertiary-fixed-dim font-label-sm text-label-sm flex items-center">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+            HIPAA Synced
+          </span>
+</div>
+<div class="w-full bg-surface-variant/20 h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-tertiary-fixed-dim h-full rounded-full" style="width: 92%"></div>
+</div>
+</div>
+<!-- Metric 4 -->
+<div class="bg-surface-container-lowest/10 backdrop-blur-md rounded-lg p-space-md flex flex-col justify-between hover:bg-surface-container-lowest/15 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">AI Inference Studies</span>
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">neurology</span>
+</div>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-lg text-headline-lg font-data-mono text-on-primary">892</span>
+<span class="inline-flex items-center text-tertiary-fixed font-label-sm text-label-sm">
+            0 drops
+          </span>
+</div>
+<div class="flex items-center justify-between text-on-primary-container font-data-mono text-body-sm mt-3">
+<span>Latency: 142ms avg</span>
+<span class="text-secondary-fixed">100% Mock OK</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Multi-Column Split: 65% Left (Governance & AI Runtime), 35% Right (Security Audit & DB Operations) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN (65% on Desktop - 8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- Section 1: User Directory & RBAC Governance Table -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<!-- Header & Top Filter Controls -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md pb-space-sm">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[22px] text-primary">admin_panel_settings</span>
+<h2 class="font-title-lg text-title-lg text-primary tracking-tight">User Directory &amp; RBAC Governance</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Manage identity credentials, role permissions, and clinical verification pipelines.</p>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="h-9 px-3 bg-surface-container text-on-surface hover:bg-surface-container-high rounded-lg font-label-md text-label-md flex items-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[17px]">person_add</span>
+<span>Enroll User</span>
+</button>
+<button class="h-9 px-3 bg-primary text-on-primary hover:bg-primary-container rounded-lg font-label-md text-label-md flex items-center gap-1.5 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[17px]">security_update_good</span>
+<span>Policy Rules</span>
+</button>
+</div>
+</div>
+<!-- Search + Filter Tab Chips -->
+<div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-sm bg-surface-container-low p-2 rounded-lg">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full h-9 pl-9 pr-space-md bg-surface-container-lowest text-on-surface font-body-sm text-body-sm rounded-md focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="userTableSearch" placeholder="Search by name, license #, patient ID, or specialty..." type="text"/>
+</div>
+<!-- Role Filter Chips -->
+<div class="flex items-center gap-1 overflow-x-auto py-0.5" id="roleFilterContainer">
+<button class="filter-tab px-3 py-1.5 rounded-md font-label-sm text-label-sm bg-primary text-on-primary font-semibold transition-all" data-filter="all">
+              All (1,428)
+            </button>
+<button class="filter-tab px-3 py-1.5 rounded-md font-label-sm text-label-sm bg-surface-container-lowest text-on-surface-variant hover:text-on-surface transition-all" data-filter="doctor">
+              Doctors (34)
+            </button>
+<button class="filter-tab px-3 py-1.5 rounded-md font-label-sm text-label-sm bg-surface-container-lowest text-on-surface-variant hover:text-on-surface transition-all" data-filter="patient">
+              Patients (1,394)
+            </button>
+<button class="filter-tab px-3 py-1.5 rounded-md font-label-sm text-label-sm bg-surface-container-lowest text-on-surface-variant hover:text-on-surface transition-all" data-filter="admin">
+              Admins (4)
+            </button>
+</div>
+</div>
+<!-- Dense RBAC Table -->
+<div class="overflow-x-auto rounded-lg shadow-sm">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-space-md">User &amp; Role</th>
+<th class="py-3 px-space-md">License / Clinical ID</th>
+<th class="py-3 px-space-md">Specialty / DOB</th>
+<th class="py-3 px-space-md">State</th>
+<th class="py-3 px-space-md text-right">Quick Governance Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 font-body-sm text-body-sm text-on-surface" id="rbacTableBody">
+<!-- Row 1: Dr. Sarah Jenkins -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-lowest" data-role="doctor">
+<td class="py-3 px-space-md">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-title-md text-title-md font-semibold">
+                      SJ
+                    </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary font-semibold leading-tight">Dr. Sarah Jenkins</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+                          Physician
+                        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">Lead Staff</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="font-data-mono text-data-mono font-medium text-primary">#MD-99412</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">NPI: 1849204822</span>
+</td>
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Radiology Lead</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dept. Diagnostic Imaging</span>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                    Active
+                  </span>
+</td>
+<td class="py-3 px-space-md text-right">
+<div class="inline-flex items-center gap-2 justify-end">
+<button class="h-8 px-2.5 rounded bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm transition-colors" title="Edit Roles">
+                      Edit Roles
+                    </button>
+<button class="h-8 px-2.5 rounded bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-colors" title="View Audit Logs">
+                      Audit
+                    </button>
+<!-- Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer ml-1" title="Revoke or Activate Account Access">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</td>
+</tr>
+<!-- Row 2: Dr. Robert Miller -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-low/20" data-role="doctor">
+<td class="py-3 px-space-md">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-variant text-on-surface flex items-center justify-center font-title-md text-title-md font-semibold">
+                      RM
+                    </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary font-semibold leading-tight">Dr. Robert Miller</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold">
+                          Attending
+                        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">External Cred</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="font-data-mono text-data-mono font-medium text-primary">#MD-88120</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">NPI: 1092837119</span>
+</td>
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Neurology</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Neuro-Oncology Clinic</span>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+                    Pending Verification
+                  </span>
+</td>
+<td class="py-3 px-space-md text-right">
+<div class="inline-flex items-center gap-1.5 justify-end">
+<button class="h-8 px-2.5 rounded bg-secondary text-on-secondary hover:bg-on-secondary-container font-label-sm text-label-sm font-medium transition-all shadow-sm">
+                      Approve Physician
+                    </button>
+<button class="h-8 px-2.5 rounded bg-error/10 text-error hover:bg-error/20 font-label-sm text-label-sm font-medium transition-colors">
+                      Reject
+                    </button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Elena Rostova -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-lowest" data-role="patient">
+<td class="py-3 px-space-md">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-title-md text-title-md font-semibold">
+                      ER
+                    </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary font-semibold leading-tight">Elena Rostova</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+                          Patient Portal
+                        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Enrolled 2023</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="font-data-mono text-data-mono font-medium text-primary">PX-8834</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">MRN: 90281-B</span>
+</td>
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono text-on-surface">DOB: 1982-04-14</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Female • 41y</span>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                    Active
+                  </span>
+</td>
+<td class="py-3 px-space-md text-right">
+<div class="inline-flex items-center gap-2 justify-end">
+<button class="h-8 px-3 rounded bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm transition-colors">
+                      Manage Access
+                    </button>
+<label class="relative inline-flex items-center cursor-pointer ml-1" title="Revoke or Activate Account Access">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</td>
+</tr>
+<!-- Row 4: Marcus Vance -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-lowest opacity-75" data-role="patient">
+<td class="py-3 px-space-md">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-title-md text-title-md font-semibold">
+                      MV
+                    </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-semibold leading-tight">Marcus Vance</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+                          Patient
+                        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Archived Chart</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="font-data-mono text-data-mono font-medium text-on-surface">PX-3910</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">MRN: 48110-D</span>
+</td>
+<td class="py-3 px-space-md">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono text-on-surface-variant">DOB: 1969-11-28</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Male • 54y</span>
+</div>
+</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+                    Inactive
+                  </span>
+</td>
+<td class="py-3 px-space-md text-right">
+<div class="inline-flex items-center gap-2 justify-end">
+<button class="h-8 px-3 rounded bg-surface-container-high hover:bg-surface-variant text-primary font-label-sm text-label-sm transition-colors">
+                      Reactivate
+                    </button>
+<label class="relative inline-flex items-center cursor-pointer ml-1" title="Revoke or Activate Account Access">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex items-center justify-between pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span>Displaying 4 active governance records</span>
+<div class="flex items-center gap-1">
+<button class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-label-sm" disabled="">Prev</button>
+<span class="px-2 font-data-mono text-label-sm">Page 1 of 357</span>
+<button class="px-2.5 py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm">Next</button>
+</div>
+</div>
+</section>
+<!-- Section 2: AI Pipeline Runtime & Feature Flags Console -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-sm border-b border-surface-container">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-primary-container text-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">tune</span>
+</div>
+<div>
+<h2 class="font-title-lg text-title-lg text-primary tracking-tight">AI Pipeline Runtime &amp; Feature Flags Console</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Configure sandbox inference parameters, mock responders, and cold-switch staging routes.</p>
+</div>
+</div>
+<span class="self-start sm:self-auto px-3 py-1 rounded-full bg-secondary-container/20 text-secondary font-data-mono text-data-mono font-semibold">
+            STATUS: PIPELINE_HOT
+          </span>
+</div>
+<!-- Flags Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Flag 1: Mock Radiology -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between gap-space-md hover:bg-surface-container transition-colors">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-bold text-primary">USE_MOCK_RADIOLOGY</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold mt-0.5">[Toggle ON - TRUE]</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Chest X-ray &amp; Brain MRI inference mocked with realistic DICOM artifacts and simulated heatmaps.
+            </p>
+<div class="pt-2 border-t border-surface-container-high/60 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Artifact Rate: 0.04%</span>
+<span class="font-data-mono text-primary font-medium">DICOM-3.0</span>
+</div>
+</div>
+<!-- Flag 2: Mock Chatbot -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between gap-space-md hover:bg-surface-container transition-colors">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-bold text-primary">USE_MOCK_CHATBOT</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold mt-0.5">[Toggle ON - TRUE]</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              LangGraph / RAG simulated clinical reasoning pipeline with PubMed verified clinical citations.
+            </p>
+<div class="pt-2 border-t border-surface-container-high/60 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Token Budget: 4096</span>
+<span class="font-data-mono text-primary font-medium">RAG-v4.1</span>
+</div>
+</div>
+<!-- Flag 3: Debug Audit Logging -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between gap-space-md hover:bg-surface-container transition-colors">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-data-mono text-data-mono font-bold text-primary">DEBUG_AUDIT_LOGGING</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold mt-0.5">[Toggle ON - ENABLED]</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Verbose payload tracing for full HIPAA Security Rule audit compliance and zero-knowledge scrub.
+            </p>
+<div class="pt-2 border-t border-surface-container-high/60 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Log Retention: 7 Yrs</span>
+<span class="font-data-mono text-primary font-medium">TLS 1.3/AES</span>
+</div>
+</div>
+</div>
+<!-- Endpoint Callout & Cold-Switch Indicator -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[26px] text-secondary mt-0.5">hub</span>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary font-semibold">PyTorch / MONAI Model Endpoint</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Standby for AI Team connection. Ready for cold-switch to production endpoints without workstation downtime.
+              </p>
+<div class="flex items-center gap-3 font-data-mono text-data-mono text-primary mt-1">
+<span class="text-secondary font-semibold">TARGET:</span>
+<span class="bg-surface-container-lowest px-2 py-0.5 rounded">https://inference-prod.monai.internal:8443/v2</span>
+<span class="text-on-surface-variant text-label-sm font-label-sm">(TLS 1.3 Certified)</span>
+</div>
+</div>
+</div>
+<button class="h-10 px-space-md bg-primary-container text-on-primary hover:bg-primary rounded-lg font-title-md text-title-md whitespace-nowrap shadow-sm transition-all active:scale-95">
+            Test Handshake
+          </button>
+</div>
+</section>
+</div>
+<!-- RIGHT COLUMN (35% on Desktop - 4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- Section 1: Live Security & Audit Feed -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary">security</span>
+<h2 class="font-title-lg text-title-lg text-primary tracking-tight">Live Security &amp; Audit Feed</h2>
+</div>
+<div class="flex items-center gap-1.5 font-data-mono text-label-sm text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span>STREAMING</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant -mt-1">
+          Cryptographically signed immutable audit trail of clinical activities.
+        </p>
+<!-- Chronological Audit Timeline -->
+<div class="relative pl-6 space-y-5 before:content-[''] before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-container-high" id="liveAuditFeed">
+<!-- Event 1 -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-secondary ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="font-data-mono text-primary font-semibold">10:42 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-data-mono text-secondary font-bold">ED25519-VERIFIED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong class="font-semibold text-primary">Dr. Sarah Jenkins</strong> approved Report <span class="font-data-mono text-secondary">#REP-9921</span> for Patient <span class="font-data-mono text-primary">#PX-8834</span> (Elena Rostova).
+            </p>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Checksum: e9f2a74c...30bf</span>
+</div>
+<!-- Event 2 -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-secondary-container ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="font-data-mono text-primary font-semibold">10:15 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-data-mono text-on-surface-variant">STATUS 200 OK</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong class="font-semibold text-primary">MockRadiologyService</strong> processed Chest X-ray <span class="font-data-mono text-secondary">#IMG-4412</span>. Execution latency: <span class="font-data-mono text-primary">142ms</span>.
+            </p>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Inference: Normal Lung Vol • No Infiltrates</span>
+</div>
+<!-- Event 3 -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-primary-container ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="font-data-mono text-primary font-semibold">09:30 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface font-semibold">ROLE_UPDATE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Admin <strong class="font-semibold text-primary">Alex Morgan</strong> updated RBAC role permissions for neurology staff cluster.
+            </p>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Scoped: 8 Physicians • Read/Write DICOM</span>
+</div>
+<!-- Event 4 -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-surface-variant ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="font-data-mono text-primary font-semibold">08:45 AM</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-data-mono text-secondary font-medium">TLS 1.3</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Doctor auth session issued for <strong class="font-semibold text-primary">dr.jenkins@mednexa.health</strong> via JWT claim.
+            </p>
+<span class="font-data-mono text-label-sm font-label-sm text-on-surface-variant">Origin: IP 10.204.1.84 • Workstation-Rad-4</span>
+</div>
+</div>
+<button class="w-full mt-2 py-2 text-center text-secondary hover:text-on-secondary-container font-label-md text-label-md bg-surface-container hover:bg-surface-container-high rounded-lg transition-colors">
+          View Complete System Log (Last 24 Hours)
+        </button>
+</section>
+<!-- Section 2: Database Seed & Maintenance Actions -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center gap-2 pb-space-sm border-b border-surface-container">
+<span class="material-symbols-outlined text-[20px] text-primary">terminal</span>
+<h2 class="font-title-lg text-title-lg text-primary tracking-tight">Database Seed &amp; Maintenance Actions</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant -mt-1">
+          Perform one-click mock data restoration, regulatory report extraction, and HSM certificate rotation.
+        </p>
+<div class="flex flex-col gap-space-sm pt-1">
+<!-- Action 1: Run Database Seed Script -->
+<button class="group relative overflow-hidden w-full p-3.5 bg-surface-container hover:bg-surface-container-high rounded-lg text-left transition-all flex items-start gap-3" id="seedDbBtn">
+<div class="w-8 h-8 rounded bg-primary-container text-on-primary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">cloud_sync</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-primary font-semibold leading-tight group-hover:text-secondary transition-colors">
+                Run Database Seed Script
+              </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                Populates 2 board doctors, 5 simulated patients, and DICOM imaging studies.
+              </span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] self-center">chevron_right</span>
+</button>
+<!-- Action 2: Export Audit Logs -->
+<button class="group relative overflow-hidden w-full p-3.5 bg-surface-container hover:bg-surface-container-high rounded-lg text-left transition-all flex items-start gap-3" id="exportLogsBtn">
+<div class="w-8 h-8 rounded bg-secondary text-on-secondary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-primary font-semibold leading-tight group-hover:text-secondary transition-colors">
+                Export Audit Logs (CSV / JSON)
+              </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                HIPAA compliant bundle with SHA-256 integrity hash verification file.
+              </span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] self-center">chevron_right</span>
+</button>
+<!-- Action 3: Encryption Keys & RBAC -->
+<button class="group relative overflow-hidden w-full p-3.5 bg-surface-container hover:bg-surface-container-high rounded-lg text-left transition-all flex items-start gap-3">
+<div class="w-8 h-8 rounded bg-surface-variant text-primary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">vpn_key</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-primary font-semibold leading-tight group-hover:text-secondary transition-colors">
+                Manage System Encryption Keys &amp; RBAC
+              </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                Review active HSM KMS rotation schedules and zero-trust policy trees.
+              </span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] self-center">chevron_right</span>
+</button>
+</div>
+<!-- Toast notification target for actions -->
+<div class="hidden p-3 rounded-lg bg-primary-container text-on-primary font-body-sm text-body-sm flex items-center gap-2" id="actionStatusToast">
+<span class="material-symbols-outlined text-secondary-container text-[18px]">check_circle</span>
+<span id="actionToastMessage">Database seed routine completed successfully.</span>
+</div>
+</section>
+</div>
+</div>
+<script>
+    // Quick Interactive Logic for Search, Tabs, and Action Toasts
+    (function() {
+      // 1. Role Filter Logic
+      const filterBtns = document.querySelectorAll('.filter-tab');
+      const tableRows = document.querySelectorAll('#rbacTableBody tr');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-primary', 'text-on-primary', 'font-semibold');
+            b.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+          });
+          btn.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+          btn.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+
+          const filter = btn.getAttribute('data-filter');
+          tableRows.forEach(row => {
+            const role = row.getAttribute('data-role');
+            if (filter === 'all' || role === filter) {
+              row.style.display = '';
+            } else {
+              row.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // 2. Table Real-time Search
+      const searchInput = document.getElementById('userTableSearch');
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          const val = e.target.value.toLowerCase().trim();
+          tableRows.forEach(row => {
+            const text = row.innerText.toLowerCase();
+            row.style.display = text.includes(val) ? '' : 'none';
+          });
+        });
+      }
+
+      // 3. Database Seed Action Toast
+      const seedBtn = document.getElementById('seedDbBtn');
+      const exportBtn = document.getElementById('exportLogsBtn');
+      const toast = document.getElementById('actionStatusToast');
+      const toastMsg = document.getElementById('actionToastMessage');
+
+      function showToast(msg) {
+        if (!toast || !toastMsg) return;
+        toastMsg.textContent = msg;
+        toast.classList.remove('hidden');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+        }, 4000);
+      }
+
+      if (seedBtn) {
+        seedBtn.addEventListener('click', () => {
+          seedBtn.classList.add('opacity-50', 'pointer-events-none');
+          setTimeout(() => {
+            seedBtn.classList.remove('opacity-50', 'pointer-events-none');
+            showToast('Seed Complete: 2 Doctors, 5 Patients, 12 Studies staged.');
+          }, 900);
+        });
+      }
+
+      if (exportBtn) {
+        exportBtn.addEventListener('click', () => {
+          showToast('Audit Log Generated: MEDNEXA-AUDIT-2024-Q2.json (Ready)');
+        });
+      }
+
+      // 4. Sync Node Telemetry
+      const refreshBtn = document.getElementById('refreshTeleBtn');
+      if (refreshBtn) {
+        refreshBtn.addEventListener('click', () => {
+          refreshBtn.classList.add('animate-spin');
+          setTimeout(() => {
+            refreshBtn.classList.remove('animate-spin');
+            showToast('Cluster synchronization finished. State: ALL_NODES_HOT');
+          }, 600);
+        });
+      }
+    })();
+  </script>
+</div></main></div></body></html>
